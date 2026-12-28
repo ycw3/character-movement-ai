@@ -52,8 +52,9 @@ function Character.list()
 end
 
 function Character.new(id)
-  toon.load()
   local folder = 'characters/' .. id
+  assert(lovr.filesystem.isFile(folder .. '/rig.lua'), 'no character called ' .. id .. '; import it with tools/import_pmx.py')
+  toon.load()
   local rig = lovr.filesystem.load(folder .. '/rig.lua')()
   local self = setmetatable({
     id = id, folder = folder, rig = rig,
