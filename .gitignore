@@ -1,0 +1,5 @@
+# Other people's models and motions: import your own, see README.md
+characters/
+motions/custom/
+
+__pycache__/
