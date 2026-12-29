@@ -107,12 +107,3 @@ lovr . check
   the movements are generated.
 - **Hair and clothes** (`src/springs.lua`). Spring bones with body collision, instead of MMD's full physics.
 - **Look** (`src/toon.lua`). MMD's toon ramps, sphere maps and outlines.
-
-## Models
-
-The models are other people's work and are deliberately not committed (`characters/` is ignored). The importer copies
-each author's terms to `characters/<id>/readme-original.txt`. In short, for the ones this was built with:
-
-- Sour式 Luka, Miku, Rin, Len and Provence (by Sour暄): no commercial, R-18, political or religious use. Editing and
-  redistribution are allowed with the readme included, but parts can't be moved to other models.
-- カノン (by かこみき): no commercial use, no gore. Edited copies may be shared only under the conditions in its readme.
